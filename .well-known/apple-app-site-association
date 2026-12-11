@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["WATR856TQ9.com.ahgl.FinBreak"],
+        "components": [
+          { "/": "/finbreak-site/unirse", "comment": "Invitation links (FinBreak/Backend/Validation/InvitationLink.swift)" },
+          { "/": "/finbreak-site/unirse/" }
+        ]
+      }
+    ]
+  }
+}
